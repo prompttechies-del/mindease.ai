@@ -1666,3 +1666,266 @@ body {
   box-shadow: none;
   filter: grayscale(1);
 }
+
+/* Mobile Optimization */
+@media (max-width: 1024px) {
+  .main-stage {
+    padding: 3rem 4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  #app {
+    flex-direction: column;
+    overflow-y: auto;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  /* Sidebar to Bottom Nav Conversion */
+  .sidebar {
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    padding: 0.5rem;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    border-right: none;
+    border-top: var(--glass-border);
+    justify-content: space-around;
+    align-items: center;
+    background: rgba(5, 5, 8, 0.95);
+    backdrop-filter: blur(20px);
+    z-index: 1000;
+  }
+
+  .sidebar-logo,
+  .sidebar-slogan,
+  .sidebar-footer,
+  .nav-item span {
+    display: none;
+  }
+
+  .nav-group {
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-around;
+    gap: 0;
+  }
+
+  .nav-item {
+    padding: 1rem;
+    border-radius: 50%;
+    margin: 0;
+    background: transparent !important;
+    border: none !important;
+  }
+
+  .nav-item .icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .nav-item.active .icon {
+    color: var(--accent-blue);
+    filter: drop-shadow(0 0 8px rgba(59, 130, 246, 0.5));
+  }
+
+  /* Main Stage Adjustments */
+  .main-stage {
+    padding: 2rem 1.5rem 6rem;
+    height: auto;
+    overflow-y: visible;
+  }
+
+  .main-top-bar {
+    margin-bottom: 2rem;
+  }
+
+  .stage-header h2 {
+    font-size: 2rem;
+  }
+
+  .search-container {
+    margin: 2rem 0;
+  }
+
+  .mood-shelf {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .mood-tile {
+    padding: 1.5rem 1rem;
+  }
+
+  .mood-tile .emoji {
+    font-size: 2.4rem;
+  }
+
+  .agent-ready-section {
+    padding: 2rem;
+    border-radius: 24px;
+  }
+
+  .agent-ready-title {
+    font-size: 1.8rem;
+  }
+
+  .mode-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 600px;
+  }
+
+  .mode-card {
+    padding: 1.25rem;
+    gap: 1rem;
+  }
+
+  .mode-icon {
+    font-size: 2.2rem;
+    min-width: 50px;
+  }
+
+  .mode-title {
+    font-size: 1.15rem;
+  }
+
+  .mode-desc {
+    display: none;
+  }
+
+  /* Chat Toggle Position */
+  .chat-toggle {
+    bottom: 5rem;
+    right: 1.5rem;
+    width: 56px;
+    height: 56px;
+  }
+
+  /* Chat Panel - Full Screen on Mobile */
+  .chat-panel {
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+    z-index: 2100;
+  }
+
+  .chat-panel-header {
+    padding: 1rem 1.5rem;
+  }
+
+  .chat-feed {
+    padding: 1.5rem;
+  }
+
+  .chat-input-wrapper {
+    padding: 1rem;
+    border-radius: 0;
+  }
+
+  /* Wellness Modal adjustments */
+  .wellness-modal {
+    width: 100%;
+    height: 100%;
+    max-height: 100vh;
+    border-radius: 0;
+    border: none;
+  }
+
+  .wellness-menu {
+    padding: 2rem 1.5rem;
+  }
+
+  .voice-top-bar {
+    padding: 1.5rem 1.5rem 0 !important;
+  }
+
+  /* Voice Overlay adjustments */
+  .voice-content {
+    padding: 2rem 1.5rem;
+  }
+
+  .voice-visualizer {
+    width: 200px;
+    height: 200px;
+  }
+
+  .pulse-circle {
+    width: 120px;
+    height: 120px;
+  }
+
+  .voice-session-status {
+    font-size: 1.4rem;
+  }
+
+  .transcript-display p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .stage-header h2 {
+    font-size: 1.75rem;
+  }
+
+  .mood-shelf {
+    gap: 0.75rem;
+  }
+
+  .mood-tile span {
+    font-size: 0.9rem;
+  }
+
+  .mode-card {
+    border-radius: 16px;
+  }
+
+  .gemini-badge {
+    margin-bottom: 1rem;
+  }
+
+  /* Login page mobile adjustments */
+  .login-card {
+    padding: 2.5rem 1.75rem;
+    border-radius: 32px;
+  }
+
+  .login-brand h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .login-header h2 {
+    font-size: 1.6rem;
+  }
+
+  .login-header p {
+    font-size: 1rem;
+    margin-bottom: 2.25rem;
+  }
+
+  .login-form {
+    gap: 1.5rem;
+  }
+
+  .login-form input {
+    padding: 1.15rem 1.4rem;
+    font-size: 1.05rem;
+  }
+
+  .login-button {
+    padding: 1.15rem;
+    font-size: 1.1rem;
+  }
+}

@@ -170,3 +170,23 @@
         transform: scale(1.05);
     }
 }
+
+@media (max-width: 768px) {
+    .game-container {
+        border-radius: 0;
+        min-height: 100vh;
+    }
+
+    .game-content {
+        padding: 1.5rem;
+    }
+
+    .game-title {
+        font-size: 1.25rem;
+    }
+
+    .soft-btn {
+        padding: 0.8rem 1.8rem;
+        font-size: 0.95rem;
+    }
+}
